@@ -8,7 +8,6 @@ RUN apt-get update \
  && rm -rf /var/lib/apt/lists/*
 
 COPY package.json ./
-COPY vendor ./vendor
 RUN npm install --omit=dev
 
 COPY src ./src
